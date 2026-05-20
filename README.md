@@ -1,7 +1,5 @@
 # μIOA Toy Economy Example
 
-# TODO exact python + lib versions incl pytest + fix seeds
-
 ## Installation
 
 Create a Conda environment with the required dependencies:
@@ -19,8 +17,6 @@ pip install -r requirements.txt
 ```
 
 ## Generating a balanced micro-scale economy
-
-(skip to use pre-generated data from ```./data/```)
 
 ```src/generate_microdata```: Code for generating balanced micro-scale economic data for μIOA framework demonstration.
 
