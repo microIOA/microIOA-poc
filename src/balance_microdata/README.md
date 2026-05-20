@@ -1,0 +1,1 @@
+Code that generates a balanced economy: balances all processes and components (defined in ```data/core_data.py```). 

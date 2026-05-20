@@ -1,0 +1,51 @@
+# Bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (generated / runtime state)
+data/state.pt
+data/state.txt
+
+# Results (all generated output)
+results/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# Docker
+.dockerignore
+
+# Mypy / type checking
+.mypy_cache/
+
+# Pytest
+.pytest_cache/

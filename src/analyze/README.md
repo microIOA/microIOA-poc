@@ -1,0 +1,1 @@
+Code to compute environmental footprints on the generated micro-economy, using different methods: μIOA (+ 'degraded' versions), EEIO, LCA.
