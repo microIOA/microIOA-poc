@@ -1,0 +1,287 @@
+===================================================================================================================
+FINAL OPTIMIZED STATE - μIOA Toy Economy
+===================================================================================================================
+
+============================================================
+LOSSES
+============================================================
+
+PHYSICAL LOSSES:
+  Loss Type                          Unweighted       Weighted
+  ------------------------------ -------------- --------------
+  Material balance (non-FD)        0.000000       0.002083
+  Material balance (FD)            0.000000       0.000000
+  Preference loss                  0.004384       0.438425
+  FD range loss                    0.000000       0.000000
+
+MONETARY LOSSES:
+  Loss Type                          Unweighted       Weighted
+  ------------------------------ -------------- --------------
+  Positive markup loss             0.000000       0.000000
+  Markup range loss                0.000000       0.000000
+  Price Consistency loss           0.000000       0.000017
+  Price range loss                 0.000000       0.000000
+
+============================================================
+OPERATING COSTS PER PROCESS (EUR per unit scale)
+============================================================
+
+ManuCo_Advanced:
+  Finishing_Advanced       :  9614.32 EUR/scale (min: 1333.33) × scale   6.540 =  62879.4 EUR total ✓
+  Stamping_Advanced        :  4807.17 EUR/scale (min: 666.67) × scale   6.540 =  31439.7 EUR total ✓
+
+ManuCo_Basic:
+  Finishing_Basic          :  5122.10 EUR/scale (min: 666.67) × scale   3.762 =  19271.3 EUR total ✓
+  Stamping_Basic           :  2561.05 EUR/scale (min: 333.33) × scale   3.762 =   9635.6 EUR total ✓
+
+MiningCo:
+  IronOreExtraction        :   107.09 EUR/scale (min: 10.00) × scale  17.647 =   1889.8 EUR total ✓
+
+PowerCo_Brown:
+  PowerGen_Brown           :    69.27 EUR/scale (min: 13.33) × scale 103.617 =   7177.5 EUR total ✓
+
+PowerCo_Green:
+  PowerGen_Green           :    78.05 EUR/scale (min: 26.67) × scale 165.320 =  12903.3 EUR total ✓
+
+ServiceCo:
+  ServiceProvision         :   104.44 EUR/scale (min: 40.00) × scale 152.549 =  15932.9 EUR total ✓
+
+SteelCo_BF:
+  SteelMake_BF             :   496.36 EUR/scale (min: 50.00) × scale  11.765 =   5839.5 EUR total ✓
+
+SteelCo_EF:
+  SteelMake_EF             :   200.39 EUR/scale (min: 66.67) × scale   6.851 =   1372.9 EUR total ✓
+
+============================================================
+ENTITY MARKUPS
+============================================================
+  ManuCo_Advanced     :  12.35% (target: 10.0-18.0%) ✓ pos:✓
+  ManuCo_Basic        :   6.84% (target: 6.0-12.0%) ✓ pos:✓
+  MiningCo            :  14.94% (target: 12.0-18.0%) ✓ pos:✓
+  PowerCo_Brown       :   5.83% (target: 5.0-8.0%) ✓ pos:✓
+  PowerCo_Green       :   6.95% (target: 5.0-8.0%) ✓ pos:✓
+  ServiceCo           :  16.38% (target: 12.0-20.0%) ✓ pos:✓
+  SteelCo_BF          :  12.58% (target: 8.0-15.0%) ✓ pos:✓
+  SteelCo_EF          :  12.89% (target: 8.0-15.0%) ✓ pos:✓
+
+============================================================
+PRICE ANALYSIS (EUR/unit)
+============================================================
+
+C (unit) [Target 15000-35000 EUR/unit]:
+  ManuCo_Advanced     : 23249.7 EUR/unit     (1 buyer) ✓ [Premium: 1.45x vs 1.50x, diff: -3.0% ✓]
+  ManuCo_Basic        : 15981.3 EUR/unit     (1 buyer) ✓
+
+E (MWh) [Target 50-150 EUR/MWh]:
+  PowerCo_Brown       :    73.4 EUR/MWh      (71.2-75.3) ✓
+  PowerCo_Green       :    84.6 EUR/MWh      (82.8-86.7) ✓ [Premium: 1.15x vs 1.15x, diff: +0.3% ✓]
+
+IronOre (ton) [Target 80-200 EUR/ton]:
+  MiningCo            :   131.7 EUR/ton      (1 buyer) ✓
+
+S (ton) [Target 500-1500 EUR/ton]:
+  SteelCo_BF          :   823.3 EUR/ton      (812.5-831.3) ✓
+  SteelCo_EF          :   916.7 EUR/ton      (912.5-922.3) ✓ [Premium: 1.11x vs 1.10x, diff: +1.2% ✓]
+
+Scrap (ton) [Target 100-400 EUR/ton]:
+  ManuCo_Advanced     :   269.1 EUR/ton      (1 buyer) ✓
+  ManuCo_Basic        :   274.8 EUR/ton      (1 buyer) ✓
+
+T (serv-h) [Target 100-250 EUR/serv-h]:
+  ServiceCo           :   146.1 EUR/serv-h   (144.1-148.4) ✓
+
+============================================================
+FINAL DEMAND ANALYSIS
+============================================================
+
+FINAL DEMAND VALUES (positive = supply to FD customers, negative = forbidden):
+  PowerCo_Green   → E         : 40.35849 MWh (norm: 0.1501)
+  PowerCo_Brown   → E         : 26.73903 MWh (norm: 0.0994)
+  SteelCo_BF      → S         :  1.18525 ton (norm: 0.0637)
+  SteelCo_EF      → S         :  1.18536 ton (norm: 0.0637)
+  ManuCo_Advanced → C         :  5.44797 unit (norm: 0.6441)
+  ManuCo_Basic    → C         :  2.82178 unit (norm: 0.3336)
+  ServiceCo       → T         : 86.37383 serv-h (norm: 0.5662)
+
+FD TOTALS BY PRODUCT:
+  Product           Total         Target Range Status
+  ---------- ------------ -------------------- ------
+  E              67.09752 MWh      50.0- 80.0 MWh        ✓
+  S               2.37061 ton       2.0-  5.0 ton        ✓
+  C               8.26975 unit      8.0- 10.0 unit       ✓
+  T              86.37383 serv-h    80.0-120.0 serv-h      ✓
+
+============================================================
+NON-FD IMBALANCES ANALYSIS
+============================================================
+  Avg |normalized imbalance|: 0.00000218 ✓
+  Total products: 5
+
+  Imbalances:
+    ManuCo_Advanced → Scrap     : -0.00003 ton (norm: -0.0000)
+    MiningCo        → IronOre   :  0.00007 ton (norm: 0.0000)
+    ManuCo_Basic    → Scrap     :  0.00003 ton (norm: 0.0000)
+    ManuCo_Advanced → C_Unfinished:  0.00000 unit (norm: 0.0000)
+    ManuCo_Basic    → C_Unfinished:  0.00000 unit (norm: 0.0000)
+
+============================================================
+ORIGIN FRACTIONS
+============================================================
+
+E → ManuCo_Advanced:
+  PowerCo_Green       :  0.9645
+  PowerCo_Brown       :  0.0355
+
+E → ManuCo_Basic:
+  PowerCo_Brown       :  0.8520
+  PowerCo_Green       :  0.1480
+
+E → MiningCo:
+  PowerCo_Brown       :  1.0000
+  PowerCo_Green       :  0.0000
+
+E → ServiceCo:
+  PowerCo_Green       :  0.7038
+  PowerCo_Brown       :  0.2962
+
+E → SteelCo_BF:
+  PowerCo_Brown       :  0.6160
+  PowerCo_Green       :  0.3840
+
+E → SteelCo_EF:
+  PowerCo_Green       :  0.7928
+  PowerCo_Brown       :  0.2072
+
+S → ManuCo_Advanced:
+  SteelCo_EF          :  0.6497
+  SteelCo_BF          :  0.3503
+
+S → ManuCo_Basic:
+  SteelCo_BF          :  1.0000
+  SteelCo_EF          :  0.0000
+
+Scrap → SteelCo_EF:
+  ManuCo_Advanced     :  0.5607
+  ManuCo_Basic        :  0.4393
+
+============================================================
+FINAL DEMAND ORIGIN FRACTIONS (from FD values)
+============================================================
+
+C → FINAL (Total: 8.270 unit):
+  ManuCo_Advanced     :  0.6588
+  ManuCo_Basic        :  0.3412
+
+E → FINAL (Total: 67.098 MWh):
+  PowerCo_Brown       :  0.3985
+  PowerCo_Green       :  0.6015
+
+S → FINAL (Total: 2.371 ton):
+  SteelCo_BF          :  0.5000
+  SteelCo_EF          :  0.5000
+
+============================================================
+DIRECT CO2 EMISSIONS BY ENTITY
+============================================================
+
+Total direct CO2 emissions: 116,987.3 kg CO2-eq
+
+Breakdown by entity:
+  Entity                     kg CO2-eq      Share
+  -------------------- --------------- ----------
+  PowerCo_Brown               82,893.6      70.9%
+  SteelCo_BF                  22,941.0      19.6%
+  PowerCo_Green                8,266.0       7.1%
+  MiningCo                     1,764.7       1.5%
+  ManuCo_Basic                   436.4       0.4%
+  SteelCo_EF                     342.5       0.3%
+  ServiceCo                      179.5       0.2%
+  ManuCo_Advanced                163.5       0.1%
+
+============================================================
+RAW DATA FOR REPRODUCIBILITY
+============================================================
+
+PROCESS SCALES:
+  ManuCo_Advanced      - Finishing_Advanced       : scale   6.5402 → 5.45 unit C
+  ManuCo_Advanced      - Stamping_Advanced        : scale   6.5402 → 6.54 unit C_Unfinished + 4.58 ton Scrap
+  ManuCo_Basic         - Finishing_Basic          : scale   3.7624 → 3.01 unit C
+  ManuCo_Basic         - Stamping_Basic           : scale   3.7624 → 3.76 unit C_Unfinished + 3.76 ton Scrap
+  MiningCo             - IronOreExtraction        : scale  17.6470 → 17.65 ton IronOre
+  PowerCo_Brown        - PowerGen_Brown           : scale 103.6170 → 103.62 MWh E
+  PowerCo_Green        - PowerGen_Green           : scale 165.3195 → 165.32 MWh E
+  ServiceCo            - ServiceProvision         : scale 152.5493 → 152.55 serv-h T
+  SteelCo_BF           - SteelMake_BF             : scale  11.7646 → 11.76 ton S
+  SteelCo_EF           - SteelMake_EF             : scale   6.8510 → 6.85 ton S
+
+PHYSICAL TRANSACTIONS:
+  ManuCo_Advanced → FINAL           : C          =     5.447971 unit
+  ManuCo_Advanced → SteelCo_EF      : Scrap      =     4.033144 ton
+  ManuCo_Basic    → FINAL           : C          =     2.821781 unit
+  ManuCo_Basic    → SteelCo_EF      : Scrap      =     3.160368 ton
+  MiningCo        → SteelCo_BF      : IronOre    =    17.646952 ton
+  PowerCo_Brown   → FINAL           : E          =    26.739029 MWh
+  PowerCo_Brown   → ManuCo_Advanced : E          =     2.319583 MWh
+  PowerCo_Brown   → ManuCo_Basic    : E          =    51.291180 MWh
+  PowerCo_Brown   → MiningCo        : E          =     1.764701 MWh
+  PowerCo_Brown   → ServiceCo       : E          =    12.199677 MWh
+  PowerCo_Brown   → SteelCo_BF      : E          =     3.623665 MWh
+  PowerCo_Brown   → SteelCo_EF      : E          =     5.679158 MWh
+  PowerCo_Green   → FINAL           : E          =    40.358490 MWh
+  PowerCo_Green   → ManuCo_Advanced : E          =    63.082226 MWh
+  PowerCo_Green   → ManuCo_Basic    : E          =     8.906818 MWh
+  PowerCo_Green   → MiningCo        : E          =     0.000001 MWh
+  PowerCo_Green   → ServiceCo       : E          =    28.988634 MWh
+  PowerCo_Green   → SteelCo_BF      : E          =     2.258652 MWh
+  PowerCo_Green   → SteelCo_EF      : E          =    21.724701 MWh
+  ServiceCo       → FINAL           : T          =    86.373825 serv-h
+  ServiceCo       → ManuCo_Advanced : T          =    43.601208 serv-h
+  ServiceCo       → ManuCo_Basic    : T          =    22.574249 serv-h
+  SteelCo_BF      → FINAL           : S          =     1.185247 ton
+  SteelCo_BF      → ManuCo_Advanced : S          =     3.054638 ton
+  SteelCo_BF      → ManuCo_Basic    : S          =     7.524749 ton
+  SteelCo_EF      → FINAL           : S          =     1.185359 ton
+  SteelCo_EF      → ManuCo_Advanced : S          =     5.665604 ton
+  SteelCo_EF      → ManuCo_Basic    : S          =     0.000001 ton
+
+INDIVIDUAL TRANSACTION PRICES:
+  ManuCo_Advanced → FINAL           : C          = 23249.72 EUR/unit
+  ManuCo_Advanced → SteelCo_EF      : Scrap      =   269.06 EUR/ton
+  ManuCo_Basic    → FINAL           : C          = 15981.31 EUR/unit
+  ManuCo_Basic    → SteelCo_EF      : Scrap      =   274.76 EUR/ton
+  MiningCo        → SteelCo_BF      : IronOre    =   131.73 EUR/ton
+  PowerCo_Brown   → FINAL           : E          =    71.18 EUR/MWh
+  PowerCo_Brown   → ManuCo_Advanced : E          =    71.38 EUR/MWh
+  PowerCo_Brown   → ManuCo_Basic    : E          =    74.41 EUR/MWh
+  PowerCo_Brown   → MiningCo        : E          =    75.27 EUR/MWh
+  PowerCo_Brown   → ServiceCo       : E          =    72.81 EUR/MWh
+  PowerCo_Brown   → SteelCo_BF      : E          =    74.95 EUR/MWh
+  PowerCo_Brown   → SteelCo_EF      : E          =    73.57 EUR/MWh
+  PowerCo_Green   → FINAL           : E          =    83.36 EUR/MWh
+  PowerCo_Green   → ManuCo_Advanced : E          =    82.82 EUR/MWh
+  PowerCo_Green   → ManuCo_Basic    : E          =    84.68 EUR/MWh
+  PowerCo_Green   → MiningCo        : E          =    86.68 EUR/MWh
+  PowerCo_Green   → ServiceCo       : E          =    83.40 EUR/MWh
+  PowerCo_Green   → SteelCo_BF      : E          =    86.21 EUR/MWh
+  PowerCo_Green   → SteelCo_EF      : E          =    84.95 EUR/MWh
+  ServiceCo       → FINAL           : T          =   148.39 EUR/serv-h
+  ServiceCo       → ManuCo_Advanced : T          =   144.15 EUR/serv-h
+  ServiceCo       → ManuCo_Basic    : T          =   145.61 EUR/serv-h
+  SteelCo_BF      → FINAL           : S          =   825.95 EUR/ton
+  SteelCo_BF      → ManuCo_Advanced : S          =   812.53 EUR/ton
+  SteelCo_BF      → ManuCo_Basic    : S          =   831.28 EUR/ton
+  SteelCo_EF      → FINAL           : S          =   915.24 EUR/ton
+  SteelCo_EF      → ManuCo_Advanced : S          =   922.29 EUR/ton
+  SteelCo_EF      → ManuCo_Basic    : S          =   912.46 EUR/ton
+
+OPERATING COSTS PER PROCESS:
+  Finishing_Advanced       :  9614.32 EUR/scale = 11541.80 EUR/unit
+  Finishing_Basic          :  5122.10 EUR/scale =  6402.63 EUR/unit
+  IronOreExtraction        :   107.09 EUR/scale =   107.09 EUR/ton
+  PowerGen_Brown           :    69.27 EUR/scale =    69.27 EUR/MWh
+  PowerGen_Green           :    78.05 EUR/scale =    78.05 EUR/MWh
+  ServiceProvision         :   104.44 EUR/scale =   104.44 EUR/serv-h
+  Stamping_Advanced        :  4807.17 EUR/scale =  4807.17 EUR/unit
+  Stamping_Basic           :  2561.05 EUR/scale =  2561.05 EUR/unit
+  SteelMake_BF             :   496.36 EUR/scale =   496.36 EUR/ton
+  SteelMake_EF             :   200.39 EUR/scale =   200.39 EUR/ton

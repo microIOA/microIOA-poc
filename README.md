@@ -7,7 +7,7 @@ Create a Conda environment with the required dependencies:
 ```bash
 conda create -n muioa python=3.10
 conda activate muioa
-cd toy_example
+cd microIOA-poc
 
 # Install CPU-only PyTorch (lighter, and enough)
 pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
@@ -25,7 +25,7 @@ pip install -r requirements.txt
 **Usage**
 
 ```bash
-cd toy_example
+cd microIOA-poc
 python -m scripts.generate_toy_economy      # Generate economy
 ```
 

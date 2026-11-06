@@ -29,10 +29,6 @@ build/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Data files (generated / runtime state)
-data/state.pt
-data/state.txt
-
 # Results (all generated output)
 results/
 
